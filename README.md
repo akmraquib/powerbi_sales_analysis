@@ -52,17 +52,23 @@ Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
 
 ### Screenshots
 **Dashboard View**
-<img width="1128" height="627" alt="dasboard" src="https://github.com/user-attachments/assets/37e3a5e9-f8cc-461f-87cc-a2d0954f3328" />
+<img width="1128" height="627" alt="dasboard" src="https://github.com/user-attachments/assets/933be8e5-d2ea-43ce-943e-5cdb99e72da9" /> <br/><br/>
+
 
 
 
 **Data Model**
-<img width="669" height="400" alt="model_view" src="https://github.com/user-attachments/assets/d3645c0b-321a-4e5b-9aa9-61eee3bd82fc" />
+
+<img width="669" height="400" alt="model_view" src="https://github.com/user-attachments/assets/202ce7b0-dd04-4527-bd3c-bcde2054419f" /><br/><br/>
+
+
 
 
 
 **DAX Measures**
-<img width="699" height="633" alt="dax_measures" src="https://github.com/user-attachments/assets/844c3ebe-93f4-4543-85a7-38bb3999defc" />
+
+<img width="699" height="633" alt="dax_measures" src="https://github.com/user-attachments/assets/eac47be5-8061-4acc-9ffb-3eaac6497302" />
+
 
 
 ### Conclusion
